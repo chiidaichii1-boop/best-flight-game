@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kestrel Ridge Run — a bush-plane sortie through Meridian Valley</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0c1220;
+    height: 100%;
+    overflow: hidden;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+  }
+  canvas {
+    display: block;
+    max-width: 100vw;
+    max-height: 100vh;
+    width: auto;
+    height: auto;
+    background: #2b4a7a;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+  }
+  #hint {
+    position: fixed;
+    left: 10px;
+    bottom: 8px;
+    color: rgba(242, 237, 224, 0.55);
+    font-size: 12px;
+    letter-spacing: 0.02em;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Kestrel Ridge Run flight game"></canvas>
+</div>
+<div id="hint">Kestrel Ridge Run · W/S throttle · A/D bank · arrows pitch · mouse steers · P pause · M mute</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
